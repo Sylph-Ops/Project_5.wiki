@@ -12,7 +12,7 @@ GCP, Azure);
 
 instance that serves a “hello world” page (index.html -
 
-'<h1>Hello World</h1>');
+`<h1>Hello World</h1>`);
 
 - only official images from Docker Hub should be used;
 
